@@ -1,0 +1,16 @@
+# Chroma vector store (large binary files)
+artifacts/chroma/
+
+# PDF corpus (copyrighted papers)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
